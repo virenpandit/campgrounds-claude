@@ -64,7 +64,7 @@ while [ 1 ] ; do
 
 	# echo "$output"
 
-	echo $output
+	echo "$output"
 	echo "$output" | grep "$SUCCESS_SEARCH" ; 
 	if [ $? -eq 0 ] ; then 
 		echo "`date` Campgrounds found"
